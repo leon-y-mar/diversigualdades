@@ -19,7 +19,9 @@ import {
   type LucideIcon,
 } from "lucide-react"
 
-export const ESTATUTO_URL = "/estatuto-diversigualdades-2025.pdf"
+export const ESTATUTO_URL = "./estatuto-diversigualdades-2025.pdf"
+/** En el build de artefacto (VITE_ARTIFACT=1) no se publica el PDF. */
+export const SHOW_ESTATUTO = !import.meta.env.VITE_ARTIFACT
 
 export const nav = [
   { href: "#nosotros", label: "Nosotros" },

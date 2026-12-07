@@ -1,6 +1,6 @@
 import { Separator } from "@/components/ui/separator"
 import { Logo } from "@/components/holo/logo"
-import { ESTATUTO_URL, nav } from "@/content"
+import { ESTATUTO_URL, SHOW_ESTATUTO, nav } from "@/content"
 
 export function Footer() {
   return (
@@ -21,9 +21,9 @@ export function Footer() {
               </a>
             ))}
             <a href="#preguntas" className="holo-link w-fit pb-0.5 text-primary-foreground/80 hover:text-primary-foreground">Preguntas</a>
-            <a href={ESTATUTO_URL} target="_blank" rel="noreferrer" className="holo-link w-fit pb-0.5 text-primary-foreground/80 hover:text-primary-foreground">
+            {SHOW_ESTATUTO && <a href={ESTATUTO_URL} target="_blank" rel="noreferrer" className="holo-link w-fit pb-0.5 text-primary-foreground/80 hover:text-primary-foreground">
               Estatuto 2025
-            </a>
+            </a>}
           </nav>
         </div>
         <Separator className="my-10 bg-white/15" />

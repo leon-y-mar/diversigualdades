@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button"
 import { SectionHeading } from "@/components/holo/section-heading"
 import { HoloCard } from "@/components/holo/holo-card"
 import { Reveal } from "@/components/holo/reveal"
-import { ESTATUTO_URL, financeRules, fundingSources, keyNumbers } from "@/content"
+import { ESTATUTO_URL, SHOW_ESTATUTO, financeRules, fundingSources, keyNumbers } from "@/content"
 
 export function Transparency() {
   return (
@@ -54,13 +54,13 @@ export function Transparency() {
         </div>
       </div>
 
-      <Reveal className="mt-12">
+      {SHOW_ESTATUTO && <Reveal className="mt-12">
         <Button asChild variant="outline" size="lg" className="rounded-full">
           <a href={ESTATUTO_URL} target="_blank" rel="noreferrer">
             <FileText /> Leer el estatuto completo (PDF)
           </a>
         </Button>
-      </Reveal>
+      </Reveal>}
     </section>
   )
 }
